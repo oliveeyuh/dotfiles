@@ -1,0 +1,50 @@
+* {
+  all: unset;
+  font-size: 14px;
+  font-family: JetBrainsMono Nerd Font Propo;
+}
+
+/* notifications */
+.notification-background {
+  -gtk-icon-size: 64px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgb(64, 64, 64);
+  color: #ffffff;
+  margin: 10px;
+  padding: 10px;
+}
+
+.notification-background .close-button {
+  -gtk-icon-size: 18px;
+  margin: 0px;
+  padding: 2px;
+  border: 1px solid #ff0066;
+  color: #ff0066;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.notification-background .close-button:hover {
+  border: 1px solid #ff4b93;
+  color: #ff4b93;
+}
+
+.notification-background .close-button:active {
+  border: 1px solid #ff96c0;
+  color: #ff96c0;
+}
+
+.notification .notification-action {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  border: 1px solid #404040;
+  margin: 4px;
+  padding: 8px;
+}
+
+.notification .notification-action:hover {
+  border: 1px solid #808080;
+}
+
+.notification .notification-action:active {
+  border: 1px solid #ff9bff;
+}

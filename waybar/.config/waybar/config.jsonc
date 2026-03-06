@@ -1,0 +1,69 @@
+// -*- mode: jsonc -*-
+{
+    "layer": "top", // Waybar at top layer
+    "position": "top", // Waybar position (top|bottom|left|right)
+    "height": 30, // Waybar height (to be removed for auto height)
+    "spacing": 0, // Gaps between modules (4px)
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/submap",
+    ],
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "modules-right": [
+        "tray",
+		"wireplumber#sink",
+		"wireplumber#source",		
+        "network",
+        "clock",
+    ],
+	// Modules configuration
+     "hyprland/workspaces": {
+         "disable-scroll": true,
+         "all-outputs": true,
+         "warp-on-scroll": false,
+         "format": "{name}",
+     },
+    "hyprland/submap": {
+        "format": "<span style=\"italic\">{}</span>"
+    },
+    "tray": {
+        "icon-size": 21,
+        "spacing": 10,
+    },
+    "clock": {
+	"interval": 1,
+	"format": "󰥔 {:%I:%M %p}",
+    "tooltip-format": "<tt><big>{calendar}</big></tt>",
+    "calendar": {
+    	"format": {
+			// "months": "<span color='#ff9bff'><b>{}</b></span>",
+    		"today": "<span color='#ff9bff'><b>{}</b></span>"
+    		}
+    	}
+    },
+    "network": {
+        "format-ethernet": "󰈀 {ifname}",
+		"tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+        "format-disconnected": "󰖪 Disconnected!",
+		"tooltip": true
+    },
+    "wireplumber#sink": {
+        "format": "{icon} {volume}%",
+        "format-muted": " Muted",
+        "format-icons": ["","",""],
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_SINK@ 5%-",
+        "on-scroll-up": "wpctl set-volume @DEFAULT_SINK@ 5%+"
+	},
+    "wireplumber#source": {
+		"node-type": "Audio/Source",
+        "format": "{icon} {volume}%",
+        "format-muted": " Muted",
+        "format-icons": [""],
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_SOURCE@ 5%-",
+        "on-scroll-up": "wpctl set-volume @DEFAULT_SOURCE@ 5%+"
+    },
+}
