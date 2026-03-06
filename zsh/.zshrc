@@ -15,8 +15,16 @@ compinit
 export PATH=$PATH:/home/liv/.spicetify
 alias updatespicetify="sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify && sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps && spicetify update"
 
+#uncomment for new prompt prompt
+
 setopt PROMPT_SUBST
-PROMPT='%B%F{cyan}%n%f%b@%B%F{cyan}%M%f%b %~ > '
+PROMPT='%F{cyan}%n%f@%F{cyan}%M%f %F{magenta}%~%f > '
+
+
+#uncomment for old prompt
+
+#setopt PROMPT_SUBST
+#PROMPT='%B%F{cyan}%n%b%f@%B%F{cyan}%M%B%f %~ > '
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
