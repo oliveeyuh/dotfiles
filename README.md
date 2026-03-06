@@ -19,7 +19,7 @@ yay -S breeze breeze-gtk nwg-look qt6ct-kde
 Stow lazymode
 ```
 cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch
-``
+```
 
 
 other apps ill just remember probably.
