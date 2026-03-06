@@ -10,7 +10,7 @@ Other fun stuff
 yay -S kitty zsh waybar vicinae swaync fastfetch hyfetch
 ```
 
-Theming deps
+Theming
 
 ```
 yay -S breeze breeze-gtk nwg-look qt6ct-kde
