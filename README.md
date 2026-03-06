@@ -16,7 +16,10 @@ Theming
 yay -S breeze breeze-gtk nwg-look qt6ct-kde
 ```
 
-Stow lazymode
+lazymode
+```
+yay -S stow git
+```
 ```
 cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch
 ```
