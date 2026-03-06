@@ -21,7 +21,7 @@ lazymode
 yay -S stow git
 ```
 ```
-cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch
+cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch qt6ct
 ```
 
 
