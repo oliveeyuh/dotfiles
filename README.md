@@ -21,7 +21,7 @@ cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch qt6ct
 Theming
 
 ```
-yay -S breeze breeze-gtk nwg-look qt6ct-kde qt6ct-kde-debug
+yay -S breeze breeze-gtk nwg-look qt6ct-kde
 ```
 
 kde apps + deps
