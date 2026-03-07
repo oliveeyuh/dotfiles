@@ -7,7 +7,7 @@ yay -S hyprland hypridle hyprlock hyprpaper hyprsunset hyprtoolkit xdg-desktop-p
 Other fun stuff
 
 ```
-yay -S kitty zsh waybar vicinae swaync fastfetch hyfetch
+yay -S kitty zsh waybar wireplumber vicinae swaync fastfetch hyfetch
 ```
 
 lazymode
