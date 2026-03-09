@@ -29,4 +29,6 @@ kde apps + deps
 yay -S dolphin ark ffmpegthumbs filelight gwenview kate kolourpaint partitionmanager kded kdecoration plasma-activities kde-cli-tools kio-extras libappindicator
 ```
 
+Fix file associations in dolphin: https://github.com/n4zz/Fix-Dolphin-File-Associations
+
 other apps ill just remember probably.
