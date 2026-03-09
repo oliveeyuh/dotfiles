@@ -31,15 +31,17 @@
     "tray": {
         "icon-size": 21,
         "spacing": 10,
+		"show-passive-items": true,
+		"reverse-direction": true,
     },
     "clock": {
-	"interval": 1,
-	"format": "󰥔 {:%I:%M %p}",
-    "tooltip-format": "<tt><big>{calendar}</big></tt>",
-    "calendar": {
-    	"format": {
-			// "months": "<span color='#ff9bff'><b>{}</b></span>",
-    		"today": "<span color='#ff9bff'><b>{}</b></span>"
+		"interval": 1,
+		"format": "󰥔 {:%I:%M %p}",
+		"tooltip-format": "<tt><big>{calendar}</big></tt>",
+		"calendar": {
+			"format": {
+				// "months": "<span color='#ff9bff'><b>{}</b></span>",
+				"today": "<span color='#ff9bff'><b>{}</b></span>"
     		}
     	}
     },
