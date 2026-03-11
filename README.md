@@ -26,7 +26,7 @@ yay -S breeze breeze-gtk nwg-look qt6ct-kde
 
 kde apps + deps
 ```
-yay -S dolphin ark ffmpegthumbs filelight gwenview kate kolourpaint partitionmanager kded kdecoration plasma-activities kservice kio-admin kde-cli-tools kio-extras libappindicator
+yay -S dolphin ark ffmpegthumbs filelight gwenview kate kolourpaint partitionmanager kded kdecoration plasma-activities kservice kio-admin kde-cli-tools kio-extras archlinux-xdg-menu libappindicator
 ```
 
 Fix file associations in dolphin: https://github.com/n4zz/Fix-Dolphin-File-Associations
