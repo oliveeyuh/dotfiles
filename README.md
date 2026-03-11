@@ -24,7 +24,7 @@ Theming
 yay -S breeze breeze-gtk nwg-look qt6ct-kde
 ```
 
-kde apps + deps
+KDE apps + deps
 ```
 yay -S dolphin ark ffmpegthumbs filelight gwenview kate kolourpaint partitionmanager kded kdecoration plasma-activities kservice kio-admin kde-cli-tools kio-extras archlinux-xdg-menu libappindicator
 ```
