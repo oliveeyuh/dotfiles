@@ -26,6 +26,8 @@ lazymode stow all
 cd ~/dotfiles && stow hypr waybar vicinae zsh kitty fetch qt6ct
 ```
 
-Fix file associations in dolphin: https://github.com/n4zz/Fix-Dolphin-File-Associations
+Fix file associations in dolphin: 
+https://github.com/n4zz/Fix-Dolphin-File-Associations
+https://www.lorenzobettini.it/2024/05/fixing-the-empty-open-with-in-dolphin-in-hyprland/
 
 other apps ill just remember probably.
