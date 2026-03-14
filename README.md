@@ -16,9 +16,9 @@ Theming
 yay -S breeze breeze-gtk nwg-look qt6ct-kde
 ```
 
-KDE apps + deps
+PCManFM + KDE apps i like + deps
 ```
-yay -S dolphin ark ffmpegthumbs filelight gwenview kate kolourpaint partitionmanager plasma-systemmonitor kded kdecoration plasma-activities kservice kio-admin kde-cli-tools kio-extras archlinux-xdg-menu libappindicator
+yay -S pcmanfm-qt ark filelight gwenview kate kolourpaint partitionmanager plasma-systemmonitor kded kdecoration plasma-activities kservice kio-admin kde-cli-tools archlinux-xdg-menu libappindicator
 ```
 
 lazymode stow all
