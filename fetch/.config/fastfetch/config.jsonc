@@ -3,37 +3,40 @@
   "modules": [
     {
       "type": "title",
-      "format": "{user-name-colored}@{host-name-colored}",
+      "format": "{user-name-colored}@{host-name-colored}"
     },
     {
       "type": "custom",
-      "format": "───────────",
+      "format": "───────────"
     },
     {
       "type": "os",
-      "format": "{pretty-name}",
-    },
-    {
-      "type": "kernel",
-    },
-    {
-      "type": "uptime",
-    },
-    {
-      "type": "packages",
-    },
-    {
-      "type": "de",
-    },
-    {
-      "type": "wm",
-    },
-    {
-      "type": "terminal",
+      "format": "{pretty-name}"
     },
 	{
-	  "type": "shell",
+	  "type": "disk",
+	  "folders": "/",
+	  "format": "{days} days",
+	  "key": "OS Age"
 	},
+    {
+      "type": "kernel"
+    },
+    {
+      "type": "uptime"
+    },
+    {
+      "type": "packages"
+    },
+    {
+      "type": "de"
+    },
+    {
+      "type": "wm"
+    },
+    {
+      "type": "terminal"
+    },
       "break",
       "break",
     {
@@ -42,24 +45,24 @@
     },
     {
       "type": "gpu",
-      "format": "{vendor} {name}",
+      "format": "{vendor} {name}"
     },
     {
-      "type": "memory",
+      "type": "memory"
     },
     {
       "type": "disk",
       "format": "{size-used} / {size-total} ({size-percentage})",
-      "key": "Disk ({name})",
+      "key": "Disk ({name})"
     },
     {
       "type": "display",
-      "format": "{width}x{height} @ {refresh-rate} Hz in {inch}\"",
+      "format": "{width}x{height} @ {refresh-rate} Hz in {inch}\""
     },
     {
       "type": "custom",
-      "format": "──────────────────────────────────────────────",
+      "format": "──────────────────────────────────────────────"
     },
-      "break",    
+      "break"
   ]
 }
