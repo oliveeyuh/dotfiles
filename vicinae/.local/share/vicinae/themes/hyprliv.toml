@@ -5,15 +5,15 @@
 # Check out the full documentation at https://docs.vicinae.com/theming/getting-started
 
 [meta]
-name = "Vicinae Dark"
-description = "Default Vicinae dark palette"
-variant = "dark"                              # "dark" | "light": impacts what icon to show in some circumstances
+name = "Hyprliv"
+description = "liv custom theme to match my hyprland/waybar setup"
+variant = "dark"
 inherits = "vicinae-dark"
-icon = "icons/theme-name.png"                 # Optional: path to theme icon (relative to the theme directory it is placed in if not an absolute path)
+icon = "icons/theme-name.png"
 
 [colors.core]
 background = "#101010"
-border = "#2e2e2e"
+border = "#303030"
 
 [colors.main_window]
 border = "#ff9bff"
