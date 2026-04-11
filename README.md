@@ -7,7 +7,7 @@ yay -S hyprland hypridle hyprlock hyprpaper hyprsunset hyprtoolkit xdg-desktop-p
 Other important stuff
 
 ```
-yay -S kitty zsh stow git waybar wireplumber haruna vicinae swaync fastfetch hyfetch xdg-desktop-portal-gtk
+yay -S kitty zsh stow git waybar wireplumber hyprcap haruna vicinae swaync fastfetch hyfetch xdg-desktop-portal-gtk
 ```
 
 Theming
