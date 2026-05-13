@@ -20,6 +20,7 @@
     ],
 	// Modules configuration
      "ext/workspaces": {
+		 "on-click": "activate",
          "disable-scroll": true,
          "all-outputs": false,
          "warp-on-scroll": false,
