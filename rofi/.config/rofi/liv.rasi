@@ -1,0 +1,87 @@
+* {
+    foreground:                  rgba ( 255, 155, 255, 100 % );
+    normal-foreground:           @foreground;
+    background:                  rgba ( 00, 00, 00, 85 % );
+    alternate-normal-foreground: @foreground;
+    normal-background:           rgba ( 0, 0, 0, 0 % );
+    selected-normal-background:  rgba ( 255, 255, 255, 50 % );
+    border-color:                @foreground;
+    spacing:                     5;
+    separatorcolor:              rgba ( 255, 155, 255, 100 % );
+    background-color:            rgba ( 0, 0, 0, 0 % );
+}
+window {
+    background-color: @background;
+    border:           2;
+    padding:          5;
+	width: 			  705;
+	height: 		  470;
+}
+message {
+    border:       1px dash 0px 0px ;
+    border-color: @separatorcolor;
+    padding:      1px ;
+}
+textbox {
+    text-color: @foreground;
+}
+listview {
+    fixed-height: 0;
+    border:       2px dash 0px 0px ;
+    border-color: @separatorcolor;
+    spacing:      2px ;
+    scrollbar:    false;
+    padding:      2px 0px 0px ;
+}
+element {
+    border:  0;
+    padding: 2px ;
+}
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+}
+element.normal.normal {
+    background-color: @normal-background;
+    text-color:       white;
+}
+element.selected.normal {
+    background-color: inherit;
+    text-color:       @foreground;
+}
+element.alternate.normal {
+    background-color: inherit;
+    text-color:       white;
+}
+scrollbar {
+    width:        4px ;
+    border:       0;
+    handle-width: 8px ;
+    padding:      0;
+}
+mode-switcher {
+    border:       2px dash 0px 0px ;
+    border-color: @separatorcolor;
+}
+inputbar {
+    spacing:    0;
+    text-color: @normal-foreground;
+    padding:    1px ;
+}
+entry {
+    spacing:    0;
+    text-color: @normal-foreground;
+}
+prompt {
+    spacing:    0;
+    text-color: @normal-foreground;
+}
+inputbar {
+    children:   [ prompt,textbox-prompt-colon,entry,case-indicator ];
+}
+textbox-prompt-colon {
+    expand:     false;
+    str:        ":";
+    margin:     0px 0.3em 0em 0em ;
+    text-color: @normal-foreground;
+}
