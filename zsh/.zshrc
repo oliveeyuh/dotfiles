@@ -16,11 +16,22 @@ export PATH=$PATH:/home/liv/.spicetify
 alias updatespicetify="sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify && sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps && spicetify update"
 
 
+#git branch code
+git_prompt() {
+    local branch="$(git symbolic-ref HEAD 2> /dev/null | cut -d'/' -f3-)"
+    local branch_truncated="${branch:0:30}"
+
+    if (( ${#branch} > ${#branch_truncated} )); then
+        branch="${branch_truncated}..."
+    fi
+
+    [ -n "${branch}" ] && echo " (${branch})"
+}
+
 #new prompt
 
 setopt PROMPT_SUBST
-PROMPT='%F{cyan}%n%f@%F{cyan}%M%f %F{magenta}%~%f > '
-
+PROMPT='%F{cyan}%n%f@%F{cyan}%M%f %F{magenta}%~$(git_prompt)%f > '
 
 #old prompt
 
