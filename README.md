@@ -1,7 +1,7 @@
-Core dependencies
+Core stuff
 
 ```
-yay -S mango hypridle hyprlock
+yay -S mango fuzzel waybar swaync hypridle hyprlock
 ```
 
 Download xdg-desktop-portal-wlr 0.7.1-2 to fix screenshare framerate issues in 0.8+
@@ -12,7 +12,7 @@ https://archive.archlinux.org/packages/x/xdg-desktop-portal-wlr/
 Other important stuff
 
 ```
-yay -S kitty zsh stow git waybar wireplumber wayfreeze-git haruna fuzzel swaync fastfetch hyfetch xdg-desktop-portal-gtk
+yay -S kitty zsh stow git wireplumber wayfreeze-git fastfetch hyfetch xdg-desktop-portal-gtk
 ```
 
 Theming
@@ -23,7 +23,7 @@ yay -S breeze breeze-gtk nwg-look qt6ct-kde
 
 apps i like :3
 ```
-yay -S pcmanfm-qt ark filelight gwenview kate kolourpaint partitionmanager btop archlinux-xdg-menu polychromatic
+yay -S pcmanfm-qt ark filelight haruna gwenview kate kolourpaint partitionmanager btop archlinux-xdg-menu polychromatic
 ```
 
 lazymode stow all
