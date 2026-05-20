@@ -12,7 +12,7 @@ window#waybar {
 
 #workspaces button {
 	padding: 0 10px;
-	background: rgba(0, 0, 0, 0.75);
+	background: rgba(0, 0, 0, 0.8);
 	box-shadow: inset 0 -2px #404040;
 }
 
@@ -28,13 +28,13 @@ window#waybar {
 }
 
 #window {
-	background: rgba(0, 0, 0, 0.75);
+	background: rgba(0, 0, 0, 0.8);
 	box-shadow: inset 0 -2px #ff9bff;
 	padding: 0 5px;
 }
 
 menu, tooltip {
-	background: rgba(0, 0, 0, 0.75);
+	background: rgba(0, 0, 0, 0.8);
 	border: 1px solid #404040;
 }
 
@@ -44,7 +44,7 @@ menuitem:hover {
 }
 
 #clock, #network, #wireplumber, #tray, #custom-notification {
-	background: rgba(0, 0, 0, 0.75);
+	background: rgba(0, 0, 0, 0.8);
 	box-shadow: inset 0 -2px #ff9bff;
 	padding: 0 5px;
 }
