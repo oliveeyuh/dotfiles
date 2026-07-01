@@ -48,7 +48,7 @@ alias update="yay && flatpak update"
 
 alias fetch="hyfetch"
 
-alias nighton="systemctl --user start hyprsunset"
-alias nightoff="systemctl --user stop hyprsunset"
+alias nighton="systemctl --user start gammastep"
+alias nightoff="systemctl --user stop gammastep"
 
 alias resetxdg="systemctl --user restart xdg-desktop-portal xdg-desktop-portal-gtk xdg-desktop-portal-hyprland"
