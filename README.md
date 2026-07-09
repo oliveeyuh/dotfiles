@@ -23,7 +23,11 @@ yay -S breeze breeze-gtk nwg-look qt6ct-kde
 
 apps i like :3
 ```
+<<<<<<< HEAD
 yay -S pcmanfm-qt ffmpegthumbnailer ark filelight haruna gwenview kate kolourpaint partitionmanager btop archlinux-xdg-menu polychromatic strawberry
+=======
+yay -S pcmanfm-qt ark filelight haruna gwenview kate kolourpaint partitionmanager btop archlinux-xdg-menu polychromatic gammastep
+>>>>>>> a1ecff2ecae3624fa11355710bc59e5e7b5dfc8f
 ```
 
 lazymode stow all
