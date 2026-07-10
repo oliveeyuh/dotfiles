@@ -5,10 +5,10 @@
     "height": 30, // Waybar height (to be removed for auto height)
     "spacing": 0, // Gaps between modules (4px)
     "modules-left": [
-        "ext/workspaces",
+        "mango/workspaces",
     ],
     "modules-center": [
-        "dwl/window"
+        "mango/window"
     ],
     "modules-right": [
         "tray",
@@ -19,7 +19,7 @@
 		"custom/notification",
     ],
 	// Modules configuration
-     "ext/workspaces": {
+     "mango/workspaces": {
 		 "on-click": "activate",
          "disable-scroll": true,
          "all-outputs": false,
