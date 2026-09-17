@@ -1,7 +1,7 @@
 Core stuff
 
 ```
-yay -S mangowm-wlonly-git fuzzel waybar-git swaync hypridle hyprlock
+yay -S mangowm-wlonly-git fuzzel waybar swaync hypridle hyprlock
 ```
 
 Download xdg-desktop-portal-wlr 0.7.1-2 to fix screenshare framerate issues in 0.8+
